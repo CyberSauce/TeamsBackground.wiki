@@ -1,3 +1,5 @@
+Use the alternate-script branch
+
 Paste this script into powershell and alter THE HTTPS:// string as well as the file names for uploading to the folder:
 
 Get-ChildItem "$env:USERPROFILE\AppData\Roaming\Microsoft\Teams\Backgrounds\Uploads\" 
